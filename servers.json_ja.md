@@ -1,8 +1,8 @@
-# For ModPack Creator
+# ModPack 製作者へ
 `config/serverobserver/servers.json` を作成することでサーバーリストや自動ログインをセットアップすることができます。
 
 `servers` フィールドは配列で、サーバーリストに初期状態で追加することができます。あなたのサーバーを記入しましょう。
-`autologin`  フィールドに自動ログインしたいサーバーを記入しましょう。
+`autologin`  フィールドに、自動ログインしたいサーバーを記入しましょう。
 
 ```json
 {
