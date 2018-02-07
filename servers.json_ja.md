@@ -14,11 +14,7 @@
 			"serverName": "ExampleServer2",
 			"serverIP": "localhost"
 		}
-	],
-	"autologin": {
-		"serverName": "AutoLoginExampleServer",
-		"serverIP": "127.0.0.1"
-	}
+	]
 }
 ```
 ※ `autologin`  フィールドはコンフィグファイルに移動されました。自動ログインしたいサーバーを記入しましょう。
